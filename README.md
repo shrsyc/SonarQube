@@ -1,1 +1,3 @@
 # SonarQube
+
+## Ways to install
